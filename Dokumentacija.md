@@ -20,5 +20,20 @@ Omogućeno je dohvatanje paginiranih automobila. Moguće je promeniti broj autom
 * **Dohvatanje jednog automobila** (Registrovani, Admin)
 Za razliku od osnovnih informacija koje se dobijaju dohvatanjem svih automobila, moguće je dohvatiti detaljne informacije o jednom automobilu, kao i informacije o korisniku koji ga prodaje. Ova funkcionalnost nije dozvoljena neautorizovanim korisnicima radi zaštite informacija o prodavcu.
 
-* **kreiranje novog automobila** (Registrovani, Admin)
+* **Kreiranje novog automobila** (Registrovani, Admin)
 Dodavanje novog automobila se detaljno validira na serveru. Sve informacije o automobilu i njegove specifikacije se moraju uneti, osim fotografija, koje su opcione.
+
+* **Izmena automobila** (Registrovani, Admin)
+Automobile mogu izmeniti samo admini i vlasnici automobila koji se menja. Takođe, na serveru se vrši detaljna validacija unetih podataka.
+
+* **Brisanje automobila** (Registrovani, Admin)
+Automobile takođe mogu brisati samo admini i vlasnici automobila koji se briše.
+
+* **Praćenje auta** (Registrovani, Admin)
+Ulogovani korisnici mogu pratiti automobile radi lakšeg nalaženja istih u budućnosti. Takođe, ukoliko žele mogu i prestati da prate oglas.
+
+* **Dohvatanje marki autmobila** (Registrovani, Admin)
+Omogućeno je dohvatanje naziva marki radi prikazivanja na korisničkom interfejsu.
+
+* **Kreiranje marki autmobila** (Admin)
+Za admine je omogućeno dodavanje novih marki automobila.
