@@ -1,2 +1,2 @@
-# Tehnologije
+# Tema projekta
 Dobrodosli
