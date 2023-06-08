@@ -10,3 +10,12 @@ U sistemu postoje 3 različite uloge korisnika (Anonimni korisnik, registrovani 
 
 * **Registracija** (Anonimni)
 Anonimni korisnici se mogu registrovati. Podaci se validiraju i u slučaju greške, korisniku se vraća tačna informacija o polju koje nije prošlo validaciju.
+
+* **Logovanje** (Anonimni)
+Za logovanje su potrebni email adresa i lozinka. Ukoliko su kredencijali ispravni, korisniku će biti vraćen novi JWT token za dalji pristup funkionalnostima.
+
+* **Dohvatanje automobila** (Anonimni, Registrovani, Admin)
+Omogućeno je dohvatanje paginiranih automobila. Moguće je promeniti broj automobila po stranici i izabrati stranicu koja će se prikazati. Takođe, moguće je uneti parametar za pretragu auta po nazivu modela, varijante ili marke.
+
+* **Dohvatanje jednog automobila** (Registrovani, Admin)
+Za razliku od osnovnih informacija koje se dobijaju dohvatanjem svih automobila, moguće je dohvatiti detaljne informacije o jednom automobilu, kao i informacije o korisniku koji ga prodaje.
