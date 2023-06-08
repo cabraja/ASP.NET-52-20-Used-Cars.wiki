@@ -18,4 +18,7 @@ Za logovanje su potrebni email adresa i lozinka. Ukoliko su kredencijali ispravn
 Omogućeno je dohvatanje paginiranih automobila. Moguće je promeniti broj automobila po stranici i izabrati stranicu koja će se prikazati. Takođe, moguće je uneti parametar za pretragu auta po nazivu modela, varijante ili marke.
 
 * **Dohvatanje jednog automobila** (Registrovani, Admin)
-Za razliku od osnovnih informacija koje se dobijaju dohvatanjem svih automobila, moguće je dohvatiti detaljne informacije o jednom automobilu, kao i informacije o korisniku koji ga prodaje.
+Za razliku od osnovnih informacija koje se dobijaju dohvatanjem svih automobila, moguće je dohvatiti detaljne informacije o jednom automobilu, kao i informacije o korisniku koji ga prodaje. Ova funkcionalnost nije dozvoljena neautorizovanim korisnicima radi zaštite informacija o prodavcu.
+
+* **kreiranje novog automobila** (Registrovani, Admin)
+Dodavanje novog automobila se detaljno validira na serveru. Sve informacije o automobilu i njegove specifikacije se moraju uneti, osim fotografija, koje su opcione.
