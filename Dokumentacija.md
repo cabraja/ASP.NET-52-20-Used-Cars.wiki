@@ -2,4 +2,4 @@ Ideja projekta je sajt za prodaju polovnih automobila putem oglasa, slično sajt
 
 # Baze podataka
 Baza podataka je napravljena korišćenjem Code-first pristupa u Entity Framework-u.
-![Dijagram baze](https://drive.google.com/file/d/1d6V1E6iRDpdVqCUGNBEvhjqtDTWwsoBI/view?usp=drive_link)
+![Screenshot_1](https://github.com/cabraja/ASP.NET-52-20-Used-Cars/assets/75589219/c4a3fcec-07c4-4969-a098-73975b0d3dc2)
