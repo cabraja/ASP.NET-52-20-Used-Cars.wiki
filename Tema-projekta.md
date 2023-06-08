@@ -1,1 +1,1 @@
-Ideja projekta je sajt za prodaju polovnih automobila putem oglasa, slično sajtu Polovni automobili ili Moj Auto. Anonimnim korisnicima je omogućeno pregledanje oglasa, dok je registrovanim korisnicima omogućeno postavljanje novih oglasa i praćenje istih.
+Ideja projekta je sajt za prodaju polovnih automobila putem oglasa, slično sajtu Polovni automobili ili Moj Auto. Registrovani korisnici mogu postavljlati svoje oglase i pratiti tuđe. Osim toga, administratori imaju mogućnost pregledanja audit logova i svih informacija o korisnicima.
