@@ -37,3 +37,9 @@ Omogućeno je dohvatanje naziva marki radi prikazivanja na korisničkom interfej
 
 * **Kreiranje marki autmobila** (Admin)
 Za admine je omogućeno dodavanje novih marki automobila.
+
+* **Brisanje korisnika** (Admin)
+Za admine je omogućeno brisanje korisnika i baze. Oglasi korisnika će u tom slučaju biti kaskadno obrisani.
+
+* **Dohvatanje svih specifikacija** (Registrovani, Admin)
+Moguće je dohvatanje svih informacija o specifikacijama i njihovim mogućim vrednostima.
